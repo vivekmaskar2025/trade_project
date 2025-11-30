@@ -1,0 +1,90 @@
+{
+	"info": {
+		"_postman_id": "bf5c6d01-7cca-4e5f-a73e-ad5231ed07bd",
+		"name": "Trade",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49183817"
+	},
+	"item": [
+		{
+			"name": "/adminServicTest",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "X-ENC-Client-Id",
+						"value": "4fZtdsk+R5ud+X8AybaaSxCHlO5+T1BQqdF/lcJBqXs=",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "UtTSOH5Kl7vWg/FNk6Jn9E82hJPiFagK7UXTbRwkqJcs8b9slG9Rpq7/BsWy1QB+ELVJbWaTxlR7D3+txiLO5aMxMTasfOqvSRGNdv2Zapo=",
+					"options": {
+						"raw": {
+							"language": "text"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/admin/getAdminUser?adminId=3W+TN8jtKrr8G/vVlmwIVViXitEi1p7u4T18kU9BxzQ=&ref=zNqgj/4kqPj4SqYojzE24Mzqra9qXcmUewYk7r4hwOE=",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"admin",
+						"getAdminUser"
+					],
+					"query": [
+						{
+							"key": "adminId",
+							"value": "3W+TN8jtKrr8G/vVlmwIVViXitEi1p7u4T18kU9BxzQ="
+						},
+						{
+							"key": "ref",
+							"value": "zNqgj/4kqPj4SqYojzE24Mzqra9qXcmUewYk7r4hwOE="
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "X-Skip-Encrypt",
+						"value": "false",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "tzEEFUVYgSxu8waC59Dy6EivuLo7b5fpvhvRmLhLPufCRUBU4lIA8NU0V23tqrWrymQrcL6VHRIKkcYU9S16qw==",
+					"options": {
+						"raw": {
+							"language": "text"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

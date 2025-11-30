@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "crypto.aes.key",
+  "type": "java.lang.String",
+  "description": "This is Crypto AES key for encryption and decryption"
+}]}
